@@ -12,16 +12,19 @@ Has 3 output datasets
 Has 7 steps
 1. [Step 1](https://github.com/matthewc100/Domo/blob/master/TEST%20DPAD%20SFDC%20users%20with%20Klue%20flag/Step%201)
 
-`--- STEP 1. We have 2 datasets; the first one is the full set of SFDC users - past and present - and the second is the list of klue users.  
---- We'll join the two tables based on the SFDC id, which is unique, and keep all the SFDC users.  So some klue fields will be blank.  
---- We'll fill those in later.  Later we can add in the session data, using the Klue id, which is also unique.  
+`--- STEP 1. We have 2 datasets; the first one is the full set of SFDC users - past and present - and the second is the list of klue users.  `
 
-SELECT sfdc.*, klue.id AS klue_id, klue.sfdc_id, klue."Has Klue Acct"
-FROM prod_dpad_sfdc_users sfdc
+`--- We'll join the two tables based on the SFDC id, which is unique, and keep all the SFDC users.  So some klue fields will be blank.  `
 
-LEFT JOIN sfdc_users_with_klue_accounts klue ON (klue.sfdc_id = sfdc.id)
+`--- We'll fill those in later.  Later we can add in the session data, using the Klue id, which is also unique. ` 
 
-GROUP BY
+`SELECT sfdc.*, klue.id AS klue_id, klue.sfdc_id, klue."Has Klue Acct"`
+
+`FROM prod_dpad_sfdc_users sfdc`
+
+`LEFT JOIN sfdc_users_with_klue_accounts klue ON (klue.sfdc_id = sfdc.id)`
+
+`GROUP BY
 country,
 countrycode,
 dell_employee_number__c,
