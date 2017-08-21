@@ -11,3 +11,8 @@ Has 3 output datasets
 
 Has 7 steps
 1. [Step 1](https://github.com/matthewc100/Domo/blob/master/TEST%20DPAD%20SFDC%20users%20with%20Klue%20flag/Step%201)
+2. [Step 2] (https://github.com/matthewc100/Domo/blob/master/TEST%20DPAD%20SFDC%20users%20with%20Klue%20flag/Step%202)
+3. [Step 2b] (https://github.com/matthewc100/Domo/blob/master/TEST%20DPAD%20SFDC%20users%20with%20Klue%20flag/Step%202b)
+4. [Step 3] (https://github.com/matthewc100/Domo/blob/master/TEST%20DPAD%20SFDC%20users%20with%20Klue%20flag/Step%203)
+2. [Step 4] (https://github.com/matthewc100/Domo/blob/master/TEST%20DPAD%20SFDC%20users%20with%20Klue%20flag/Step%204)
+2. [Step 4b] (https://github.com/matthewc100/Domo/blob/master/TEST%20DPAD%20SFDC%20users%20with%20Klue%20flag/Step%204b)
