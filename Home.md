@@ -1,10 +1,6 @@
-Welcome to the Domo wiki!  Here you will find a list of the curated data sources you can use to answer your business question.  If you have created a data source and want to promote it for reuse, then follow the instructions [here:]() <https://github.com/link-to-something>
+Welcome to the Domo wiki!  Here you will find a list of the issues between Domo and Dell EMC, and meeting notes
 
 ## How to begin
+## Meeting Notes
 
-## list of datasets
 
-## list of dataflows
-
-### best practices for naming your dataflow
-### what is a dataflow?
